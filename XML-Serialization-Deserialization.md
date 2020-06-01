@@ -1,4 +1,4 @@
-## XML Serialization/Deserialization
+## directives
 ```c#
 using System.IO;
 using DrOpen.DrData.DrDataSx;
