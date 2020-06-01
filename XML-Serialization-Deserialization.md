@@ -1,4 +1,4 @@
-## directives
+## Directives
 ```c#
 using System.IO;
 using DrOpen.DrData.DrDataSx;
