@@ -5,9 +5,11 @@ using System.IO;
 using DrOpen.DrData.DrDataSx;
 using DrOpen.DrData.DrDataObject;
 
-static void Main()
+static void Deserialize()
 {
-  var fs = new FileStream(@"c:\\node.xml", FileMode.Open, FileAccess.Read);
-  var n = DDNodeSxe.Deserialize(fs);
+    using (var fs = new FileStream("c:\\node.xml", FileMode.Open, FileAccess.Read))
+    {
+        var n = DDNodeSxe.Deserialize(fs);
+    }
 }
 ```
