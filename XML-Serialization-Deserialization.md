@@ -22,7 +22,7 @@ static void Serialize()
 ```c#
 static void Deserialize()
 {
-    using (var fs = new FileStream("c:\\node.xml", FileMode.Open, FileAccess.Read))
+    using (var fs = new FileStream("node.xml", FileMode.Open, FileAccess.Read))
     {
         var n = DDNodeSxe.Deserialize(fs);
     }
