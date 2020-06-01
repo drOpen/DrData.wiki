@@ -8,6 +8,6 @@ using DrOpen.DrData.DrDataObject;
 static void Main()
 {
   var fs = new FileStream(@"c:\\node.xml", FileMode.Open, FileAccess.Read);
-  var n = DrOpen.DrData.DrDataSx.DDNodeSxe.Deserialize(fs);
+  var n = DDNodeSxe.Deserialize(fs);
 }
 ```
